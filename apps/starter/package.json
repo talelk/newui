@@ -41,7 +41,7 @@
     "@tanstack/solid-query": "5.104.3",
     "@tanstack/solid-query-devtools": "5.104.3",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.4",
+    "vite": "^8.3.7",
     "vite-plugin-solid": "^2.11.14"
   },
   "license": "Apache-2.0"

@@ -31,7 +31,7 @@
     "storybook": "10.6.2",
     "storybook-solidjs-vite": "10.7.2",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.4",
+    "vite": "^8.3.7",
     "vite-plugin-solid": "^2.11.14"
   },
   "license": "Apache-2.0"
